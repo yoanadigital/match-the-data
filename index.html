@@ -86,6 +86,19 @@ body.test .skip{display:none}
 #cdots{position:absolute;left:106px;top:24px;display:flex;gap:8px}
 #cdots i{width:8px;height:8px;border-radius:4px;background:#bdbdbd}#cdots i.on{width:24px;background:#1d1d1d}
 #cplay{bottom:calc(55px - var(--b));display:none}
+
+/* only while Uzeo's test button is on the page */
+body:has(>div[data-testy]) #how{bottom:calc(122px - var(--b))!important}
+body:has(>div[data-testy]) #play{bottom:calc(203px - var(--b))!important}
+body:has(>div[data-testy]) .hint{bottom:calc(150px - var(--b) * 2)}
+body:has(>div[data-testy]) #track{top:calc(152px - var(--t))}
+body:has(>div[data-testy]) #ctrl{top:calc(677px - var(--t))}
+body:has(>div[data-testy]) #cplay{bottom:calc(114px - var(--b))}
+body:has(>div[data-testy]) #xcard .face:has(.m:not(.h)) svg{transform:translateY(-30px)}
+body:has(>div[data-testy]) #xcard .face:has(.m:not(.h)) .m.h{top:338px!important}
+body:has(>div[data-testy]) #xcard .face:not(:has(.m:not(.h))) .m.h{top:296px!important}
+body:has(>div[data-testy]) #got{left:45px;width:337px;bottom:auto;top:calc(645px - var(--t))}
+body:has(>div[data-testy]) #msg{bottom:calc(116px - var(--b))}
 </style>
 <script async src="https://uzeo.app/t.js" data-site="site_12a55c9868b54d34c2"></script>
 </head>
